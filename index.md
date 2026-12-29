@@ -44,7 +44,7 @@ Honors: Beihang University First-Class Scholarship; Outstanding Camper, 2025 Spr
 Reviewer: AAAI(25), ICML(26)<br>
 </div>
 
-<span id="news"></span>
+<!-- <span id="news"></span>
 ## Recent News
 
 <div style="height: 200px; overflow: auto;">
@@ -56,7 +56,7 @@ Reviewer: AAAI(25), ICML(26)<br>
 </ul>
 </div>
 
-<span id="pub"></span>
+<span id="pub"></span> -->
 ## Publications [[2026](#pub2026) -[2025](#pub2025)]
 
 
