@@ -66,7 +66,7 @@ Reviewer: AAAI(25), ICML(26)<br>
 <h3 id="pub2026">2026</h3>
 
 - MaPP: A Unified Marginalized Posterior-Predictive Framework for Data-Efficient RLVR<br>
-Yangyang Ren\#, Haodong Zhu\#, Sheng Xu, Yanjing Li, Nikolai Yu. Zolotykh, Wentao Zhang, Baochang Zhang<br>
+Yangyang Ren, Haodong Zhu, Sheng Xu, Yanjing Li, Nikolai Yu. Zolotykh, Wentao Zhang, Baochang Zhang<br>
 *The Fortieth Annual Conference on Neural Information Processing Systems （NeurIPS*, 2026.<br>
 [[arXiv]](https://arxiv.org/abs/2609.34990) 
 
@@ -76,12 +76,12 @@ Haodong Zhu, Yangyang Ren, Yanjing Li, Mingbao Lin, Linlin Yang, Xuhui Liu, Xian
 [[arXiv]](https://arxiv.org/pdf/2603.04135)
 
 - InfraNet: Quality-Aware RGB Guidance for Efficient Infrared Object Detection<br>
-Zichao Feng\#, Haodong Zhu\#, Jingying Yang, Sheng Xu, Yangyang Ren, Yuguang Yang, Xuhui Liu, Juan Zhang, Tian Wang, Linlin Yang, Baochang Zhang<br>
+Zichao Feng, Haodong Zhu, Jingying Yang, Sheng Xu, Yangyang Ren, Yuguang Yang, Xuhui Liu, Juan Zhang, Tian Wang, Linlin Yang, Baochang Zhang<br>
 *European Conference on Computer Vision (ECCV)*, 2026.<br>
 [[arXiv]](https://arxiv.org/abs/2607.03795)
 
 - UrbanGS: Efficient and Scalable Architecture for Geometrically Accurate Large-Scene Reconstruction<br>
-Changbai Li\#, Haodong Zhu\#, Hanlin Chen, Xiuping Liang, Tongfei Chen, Shuwei Shao, Linlin Yang, Huobin Tan, Baochang Zhang<br>
+Changbai Li, Haodong Zhu, Hanlin Chen, Xiuping Liang, Tongfei Chen, Shuwei Shao, Linlin Yang, Huobin Tan, Baochang Zhang<br>
 *International Conference on Learning Representations (ICLR)*, 2026.<br>
 [[arXiv]](https://arxiv.org/abs/2602.02089) 
 
@@ -94,7 +94,7 @@ Haodong Zhu, Wenhao Dong, Linlin Yang, Hong Li, Yuguang Yang, Yangyang Ren, Qing
 
 
 - Fusion-mamba for cross-modality object detection<br>
-Wenhao Dong\#, Haodong Zhu\#, Shaohui Lin, Xiaoyan Luo, Yunhang Shen, Xuhui Liu, Juan Zhang, Guodong Guo, Baochang Zhang<br>
+Wenhao Dong, Haodong Zhu, Shaohui Lin, Xiaoyan Luo, Yunhang Shen, Xuhui Liu, Juan Zhang, Guodong Guo, Baochang Zhang<br>
 *IEEE Transactions on Multimedia*, 2025.<br>
 [[arXiv]](https://arxiv.org/pdf/2404.09146) 
 
